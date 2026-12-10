@@ -244,14 +244,9 @@ export function Projects() {
   return (
     <section id="projects" className="theme-dark section-gap">
       <div className="frame">
-        <div className="mb-14 md:mb-20 flex flex-col gap-3 md:flex-row md:items-baseline md:justify-between">
-          <h2 data-reveal className="font-display font-bold text-4xl md:text-5xl tracking-tight">
-            Projects
-          </h2>
-          <p data-reveal style={{ "--i": 1 } as React.CSSProperties} className="max-w-[46ch] text-ink-soft">
-            Twelve builds from the last two years, newest first.
-          </p>
-        </div>
+        <h2 data-reveal className="mb-14 md:mb-20 font-display font-bold text-4xl md:text-5xl tracking-tight">
+          Projects
+        </h2>
 
         <div className="flex flex-col gap-20 md:gap-28">
           {FEATURED.map((p, i) => (
