@@ -43,6 +43,25 @@ const PROJECTS: Project[] = [
     tools: ["Node.js", "Express", "Python", "Firestore", "Google Cloud"],
   },
   {
+    title: "Where Massachusetts Could Add High School Music Programs",
+    kind: "GIS",
+    period: "Sep 2026 – Dec 2026",
+    year: "2026",
+    description: [
+      "Ran a census-tract suitability analysis in ArcGIS Pro to find where Massachusetts could start new high school band, choir, and orchestra programs, joining state arts-enrollment records to 2020–2024 American Community Survey estimates",
+      "Narrowed 1,612 tracts to the 169 (about 10%) with both room to grow and the means to sustain new ensembles: under 15% of grades 9–12 students take music, median household income is $80,000 or more, and at least 20% of residents are under 18",
+      "Mapped each criterion and the school districts holding suitable tracts, showing they cluster in Boston's suburbs and small cities such as Newton, Lowell, and Lynn, while Western Massachusetts has almost none",
+    ],
+    tools: ["ArcGIS Pro", "Suitability analysis", "Spatial joins", "Census ACS"],
+    links: [{ href: "/projects/ma-music-poster-full.webp", label: "Full poster", icon: "external" }],
+    image: {
+      src: "projects/ma-music-poster.webp",
+      alt: "Course poster: a main map of Massachusetts census tracts suitable for new high school music programs, maps of music enrollment, household income and residents under 18, and suitable school districts",
+      width: 2000,
+      height: 1500,
+    },
+  },
+  {
     title: "Smash Ultimate Rankings Dashboard",
     kind: "Statistics",
     period: "Sep 2026",
@@ -230,7 +249,7 @@ export function Projects() {
             Projects
           </h2>
           <p data-reveal style={{ "--i": 1 } as React.CSSProperties} className="max-w-[46ch] text-ink-soft">
-            Eleven builds from the last two years, newest first.
+            Twelve builds from the last two years, newest first.
           </p>
         </div>
 

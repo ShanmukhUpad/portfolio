@@ -42,7 +42,14 @@ export function ResourceLinks({ links }: { links?: ResourceLink[] }) {
         return (
           <li key={link.href}>
             {link.href.startsWith("/") ? (
-              <Link href={link.href} download={link.download || undefined} className={linkClass}>
+              <Link
+                href={link.href}
+                download={link.download || undefined}
+                // A file to view, not a page: let the browser open it in a new tab
+                target={link.download ? undefined : "_blank"}
+                prefetch={false}
+                className={linkClass}
+              >
                 {content}
               </Link>
             ) : (
