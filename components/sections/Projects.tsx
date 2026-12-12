@@ -170,19 +170,6 @@ const PROJECTS: Project[] = [
     },
   },
   {
-    title: "Urban AR GIS: Hand-Tracked 3D City Viewer",
-    kind: "AR & graphics",
-    period: "Mar 2026",
-    year: "2026",
-    description: [
-      "Built a gesture-controlled 3D city viewer with MediaPipe hand tracking (clench to zoom, point to pan, grab to move buildings)",
-      "Kept real-time rendering smooth by running hand tracking on a separate thread from the ModernGL renderer",
-      "Generated 3D cities from OpenStreetMap footprints projected with pyproj, with GLSL lighting and haze over satellite imagery",
-    ],
-    tools: ["Python", "MediaPipe", "OpenCV", "ModernGL", "GLSL", "pyproj", "Shapely"],
-    links: [{ href: "https://github.com/ShanmukhUpad/urban-ar-gis", label: "GitHub", icon: "github" }],
-  },
-  {
     title: "PlantRoute",
     kind: "Hackathon",
     period: "Feb 2026 – Mar 2026",
