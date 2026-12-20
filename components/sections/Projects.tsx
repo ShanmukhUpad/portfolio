@@ -14,6 +14,29 @@ interface Project {
 
 const PROJECTS: Project[] = [
   {
+    title: "UIUC Campus Explorer",
+    kind: "3D mapping",
+    period: "Dec 2026 – Present",
+    year: "2026",
+    description: [
+      "Built a 3D map of the UIUC campus that runs in the browser, using building footprints from OpenStreetMap",
+      "Let users click any building to see its name, use, and height, or search for one and fly straight to it",
+      "Added a shadow study that moves the sun to any date and time, so users can see how buildings shade campus",
+      "Added a measuring tool and an optional photorealistic view streamed from Google's 3D map data",
+    ],
+    tools: ["JavaScript", "three.js", "Python", "OpenStreetMap", "Google Photorealistic 3D Tiles"],
+    links: [
+      { href: "https://shanmukhupad.github.io/Campus-Explorer/", label: "Website", icon: "external" },
+      { href: "https://github.com/ShanmukhUpad/Campus-Explorer", label: "GitHub", icon: "github" },
+    ],
+    image: {
+      src: "projects/campus-explorer.webp",
+      alt: "UIUC Campus Explorer: the campus as a round 3D table model in the Realistic view with the painted Storybook style, in summer",
+      width: 1600,
+      height: 900,
+    },
+  },
+  {
     title: "Street-to-3D: Visual Odometry & 3D Mapping",
     kind: "Computer vision",
     period: "Oct 2026 – Present",
