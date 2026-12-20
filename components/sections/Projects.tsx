@@ -32,8 +32,8 @@ const PROJECTS: Project[] = [
     image: {
       src: "projects/campus-explorer.webp",
       alt: "UIUC Campus Explorer: the campus as a round 3D table model in the Realistic view with the painted Storybook style, in summer",
-      width: 1600,
-      height: 900,
+      width: 1440,
+      height: 710,
     },
   },
   {
