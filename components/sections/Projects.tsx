@@ -19,21 +19,21 @@ const PROJECTS: Project[] = [
     period: "Dec 2026 – Present",
     year: "2026",
     description: [
-      "Built a 3D map of the UIUC campus that runs in the browser, using building footprints from OpenStreetMap",
-      "Let users click any building to see its name, use, and height, or search for one and fly straight to it",
-      "Added a shadow study that moves the sun to any date and time, so users can see how buildings shade campus",
-      "Added a measuring tool and an optional photorealistic view streamed from Google's 3D map data",
+      "Built a 3D map of the UIUC campus for the web, with a photorealistic view from Google's 3D map data",
+      "Measured the heights of 969 campus buildings from public lidar scans and added floor counts from university records",
+      "Added a lidar view that shows campus as 2.4 million points colored by elevation and runs smoothly in the browser",
+      "Let users search for any building, measure distances, and see how shadows fall across campus at any date and time",
     ],
-    tools: ["JavaScript", "three.js", "Python", "OpenStreetMap", "Google Photorealistic 3D Tiles"],
+    tools: ["JavaScript", "three.js", "Python", "USGS lidar", "OpenStreetMap", "Google Photorealistic 3D Tiles"],
     links: [
       { href: "https://shanmukhupad.github.io/Campus-Explorer/", label: "Website", icon: "external" },
       { href: "https://github.com/ShanmukhUpad/Campus-Explorer", label: "GitHub", icon: "github" },
     ],
     image: {
       src: "projects/campus-explorer.webp",
-      alt: "UIUC Campus Explorer: the Illini Union and nearby buildings on the Main Quad in the Realistic view with the painted Storybook style",
+      alt: "UIUC Campus Explorer: the Illini Union in the painted photorealistic view (top) and the same area as a lidar point cloud colored by elevation (bottom)",
       width: 1600,
-      height: 822,
+      height: 2009,
     },
   },
   {
