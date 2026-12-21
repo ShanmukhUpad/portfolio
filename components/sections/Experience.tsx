@@ -62,8 +62,8 @@ const EXPERIENCES: Role[] = [
       { href: "/bias_reduction.html", label: "View", icon: "external" },
     ],
     bullets: [
-      "Cut the largest cross-neighborhood recall gap by 99% by writing a custom Group-DRO XGBoost objective with a hand-derived gradient and Hessian",
-      "Predicted which bias fix would work by tracing the gap to a ranking deficit, not a threshold artifact, via per-group ROC AUC across 8,312 inspections",
+      "Cut the recall gap between neighborhood groups by 99% (0.125 to 0.001) by setting a separate decision threshold for each group",
+      "Showed that a custom Group-DRO XGBoost objective closed only about 5% of the gap, because the model ranked restaurants less accurately in affluent neighborhoods (per-group ROC AUC, 8,312 inspections)",
       "Rebuilt the City's inspection forecasting pipeline on 2018-present data and clustered neighborhoods into 3 typologies with k-means and Ward clustering",
     ],
     image: {
