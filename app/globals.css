@@ -1,4 +1,6 @@
 @import "tailwindcss";
+/* 18 MB notebook export: scanning it for class names stalls the build. */
+@source not "../public/dc_autocorrelation.html";
 
 @theme {
   /* Ground and ink — white page, purple ink, one lavender accent */
